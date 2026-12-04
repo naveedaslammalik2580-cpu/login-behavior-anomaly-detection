@@ -1,0 +1,15 @@
+metric,value
+testing_records,2000
+actual_normal,1844
+actual_anomalous,156
+predicted_normal,1865
+predicted_anomalous,135
+true_positive_TP,54
+false_positive_FP,81
+false_negative_FN,102
+true_negative_TN,1763
+precision,0.4000
+recall,0.3462
+f1_score,0.3711
+false_positive_rate_percent,4.39
+accuracy_percent,90.85
